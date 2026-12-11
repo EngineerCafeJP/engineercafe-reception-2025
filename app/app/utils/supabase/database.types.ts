@@ -172,14 +172,17 @@ export type Database = {
       jobs: {
         Row: {
           created_at: string | null;
+          display_order: number;
           id: number;
         };
         Insert: {
           created_at?: string | null;
+          display_order?: number;
           id?: never;
         };
         Update: {
           created_at?: string | null;
+          display_order?: number;
           id?: never;
         };
         Relationships: [];
